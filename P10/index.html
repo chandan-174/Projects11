@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechGear - Mini E-Commerce Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <h1 class="logo">TechGear</h1>
+            <button class="cart-toggle" id="cartToggle">
+                🛒 Cart <span class="cart-count" id="cartCount">0</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Sidebar with Filters -->
+        <aside class="sidebar">
+            <div class="filter-section">
+                <h3>Filters</h3>
+                
+                <!-- Category Filter -->
+                <div class="filter-group">
+                    <label class="filter-title">Category</label>
+                    <div class="filter-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="category-filter" value="all" checked>
+                            All Products
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="category-filter" value="headphones">
+                            Headphones
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="category-filter" value="speakers">
+                            Speakers
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="category-filter" value="cables">
+                            Cables & Adapters
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Price Range Filter -->
+                <div class="filter-group">
+                    <label class="filter-title">Price Range</label>
+                    <div class="price-range">
+                        <input type="range" id="priceMin" min="0" max="500" value="0" class="price-slider">
+                        <input type="range" id="priceMax" min="0" max="500" value="500" class="price-slider">
+                    </div>
+                    <div class="price-display">
+                        <span id="priceMinDisplay">$0</span> - <span id="priceMaxDisplay">$500</span>
+                    </div>
+                </div>
+
+                <!-- Rating Filter -->
+                <div class="filter-group">
+                    <label class="filter-title">Rating</label>
+                    <div class="filter-options">
+                        <label class="checkbox-label">
+                            <input type="radio" name="rating" value="all" checked>
+                            All Ratings
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="radio" name="rating" value="4">
+                            ⭐⭐⭐⭐+ (4 & up)
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="radio" name="rating" value="3">
+                            ⭐⭐⭐+ (3 & up)
+                        </label>
+                    </div>
+                </div>
+
+                <button class="reset-filters" id="resetFilters">Reset Filters</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Sorting Section -->
+            <div class="top-bar">
+                <div class="results-info">
+                    <span id="resultsCount">Showing 0 products</span>
+                </div>
+                <div class="sort-container">
+                    <label for="sortBy">Sort by:</label>
+                    <select id="sortBy" class="sort-select">
+                        <option value="featured">Featured</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="rating">Highest Rated</option>
+                        <option value="newest">Newest</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be dynamically inserted here -->
+            </div>
+
+            <!-- No Products Message -->
+            <div class="no-products" id="noProducts" style="display: none;">
+                <p>No products match your filters. Try adjusting your search criteria.</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Shopping Cart</h2>
+            <button class="close-cart" id="closeCart">✕</button>
+        </div>
+        
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+
+        <div class="cart-summary">
+            <div class="summary-row">
+                <span>Subtotal:</span>
+                <span id="subtotal">$0.00</span>
+            </div>
+            <div class="summary-row">
+                <span>Tax (10%):</span>
+                <span id="tax">$0.00</span>
+            </div>
+            <div class="summary-row total">
+                <span>Total:</span>
+                <span id="total">$0.00</span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+            <button class="clear-cart-btn" id="clearCartBtn">Clear Cart</button>
+        </div>
+    </aside>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

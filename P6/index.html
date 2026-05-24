@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serenity Luxury Resort - Paradise Awaits</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Serenity Luxury Resort</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#amenities">Amenities</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#booking">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background" style="background-image: url('https://images.unsplash.com/photo-1540932239986-310128078f3f?w=1200&h=600&fit=crop');"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Serenity Luxury Resort</h1>
+            <p class="hero-subtitle">Experience Paradise on Earth</p>
+            <a href="#booking" class="cta-button">Reserve Your Escape</a>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section id="booking" class="booking-section">
+        <div class="section-container">
+            <h2 class="section-title">Plan Your Getaway</h2>
+            <form class="booking-form" id="bookingForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="checkIn">Check-in Date</label>
+                        <input type="date" id="checkIn" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="checkOut">Check-out Date</label>
+                        <input type="date" id="checkOut" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <select id="guests" required>
+                            <option value="">Select guests</option>
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5+ Guests</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="roomType">Room Type</label>
+                        <select id="roomType" required>
+                            <option value="">Select room type</option>
+                            <option value="deluxe">Deluxe Room</option>
+                            <option value="suite">Luxury Suite</option>
+                            <option value="villa">Private Villa</option>
+                            <option value="penthouse">Penthouse</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" required>
+                    </div>
+                </div>
+                <button type="submit" class="submit-button">Check Availability</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Room Showcase Section -->
+    <section id="rooms" class="rooms-section">
+        <div class="section-container">
+            <h2 class="section-title">Our Exquisite Rooms</h2>
+            <div class="rooms-grid">
+                <!-- Deluxe Room -->
+                <div class="room-card">
+                    <div class="room-image" style="background-image: url('https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400&h=300&fit=crop');"></div>
+                    <div class="room-content">
+                        <h3>Deluxe Room</h3>
+                        <p class="room-description">Elegant comfort with breathtaking ocean views</p>
+                        <ul class="room-amenities">
+                            <li>32 m² spacious room</li>
+                            <li>Premium linens & bedding</li>
+                            <li>Marble bathroom</li>
+                            <li>24/7 room service</li>
+                        </ul>
+                        <div class="room-price">From $299/night</div>
+                    </div>
+                </div>
+
+                <!-- Luxury Suite -->
+                <div class="room-card">
+                    <div class="room-image" style="background-image: url('https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400&h=300&fit=crop');"></div>
+                    <div class="room-content">
+                        <h3>Luxury Suite</h3>
+                        <p class="room-description">Sophisticated living with separate lounge area</p>
+                        <ul class="room-amenities">
+                            <li>55 m² suite with lounge</li>
+                            <li>Luxury toiletries</li>
+                            <li>Jacuzzi bathtub</li>
+                            <li>Private balcony</li>
+                        </ul>
+                        <div class="room-price">From $499/night</div>
+                    </div>
+                </div>
+
+                <!-- Private Villa -->
+                <div class="room-card">
+                    <div class="room-image" style="background-image: url('https://images.unsplash.com/photo-1520869ac399-e21016e50d4b?w=400&h=300&fit=crop');"></div>
+                    <div class="room-content">
+                        <h3>Private Villa</h3>
+                        <p class="room-description">Ultimate luxury with personal paradise</p>
+                        <ul class="room-amenities">
+                            <li>150 m² private villa</li>
+                            <li>Private pool</li>
+                            <li>Infinity edge terrace</li>
+                            <li>Concierge service</li>
+                        </ul>
+                        <div class="room-price">From $999/night</div>
+                    </div>
+                </div>
+
+                <!-- Penthouse -->
+                <div class="room-card">
+                    <div class="room-image" style="background-image: url('https://images.unsplash.com/photo-1578683800122-3b36b0f4fc4f?w=400&h=300&fit=crop');"></div>
+                    <div class="room-content">
+                        <h3>Penthouse Suite</h3>
+                        <p class="room-description">The ultimate luxury experience</p>
+                        <ul class="room-amenities">
+                            <li>300 m² penthouse</li>
+                            <li>360° views</li>
+                            <li>Private cinema</li>
+                            <li>Personal butler</li>
+                        </ul>
+                        <div class="room-price">From $2,499/night</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section id="amenities" class="amenities-section">
+        <div class="section-container">
+            <h2 class="section-title">World-Class Amenities</h2>
+            <div class="amenities-grid">
+                <div class="amenity-card">
+                    <div class="amenity-icon">🏊</div>
+                    <h3>Olympic Pool</h3>
+                    <p>Heated infinity pool with cabana service</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">🍽️</div>
+                    <h3>Fine Dining</h3>
+                    <p>Michelin-starred restaurants & bars</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">💆</div>
+                    <h3>Spa & Wellness</h3>
+                    <p>World-class spa with holistic treatments</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">🏋️</div>
+                    <h3>Fitness Center</h3>
+                    <p>State-of-the-art equipment & personal trainers</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">🎾</div>
+                    <h3>Sports & Recreation</h3>
+                    <p>Tennis, golf, water sports & more</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">🎭</div>
+                    <h3>Entertainment</h3>
+                    <p>Live performances & cultural events</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">🚗</div>
+                    <h3>Transportation</h3>
+                    <p>Private car service & yacht charters</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">👶</div>
+                    <h3>Kids Club</h3>
+                    <p>Supervised activities for children</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="section-container">
+            <h2 class="section-title">Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=400&h=400&fit=crop" alt="Resort exterior">
+                    <div class="gallery-overlay">Resort View</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1554995207-c18210cc9105?w=400&h=400&fit=crop" alt="Beach">
+                    <div class="gallery-overlay">Private Beach</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&h=400&fit=crop" alt="Sunset">
+                    <div class="gallery-overlay">Sunset Lounge</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1520573863338-aa06a83e4bd7?w=400&h=400&fit=crop" alt="Restaurant">
+                    <div class="gallery-overlay">Fine Dining</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400&h=400&fit=crop" alt="Spa">
+                    <div class="gallery-overlay">Spa & Wellness</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1564181286928-e31dc8901dce?w=400&h=400&fit=crop" alt="Pool">
+                    <div class="gallery-overlay">Infinity Pool</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews-section">
+        <div class="section-container">
+            <h2 class="section-title">Guest Reviews</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>United States</p>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                    <p class="review-text">"An absolutely unforgettable experience! The staff went above and beyond to make our honeymoon perfect. The attention to detail in every aspect was remarkable."</p>
+                    <p class="review-date">June 2025</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <h4>Michael Chen</h4>
+                            <p>Singapore</p>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                    <p class="review-text">"This resort redefines luxury. The amenities are world-class, the food is exceptional, and the ambiance is absolutely pristine. Worth every penny!"</p>
+                    <p class="review-date">May 2025</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <h4>Emma Wilson</h4>
+                            <p>United Kingdom</p>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                    <p class="review-text">"Serenity truly lives up to its name. I found complete peace and tranquility here. The spa treatments were divine, and the beach was pristine."</p>
+                    <p class="review-date">April 2025</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <h4>David Martinez</h4>
+                            <p>Spain</p>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                    <p class="review-text">"The sunset views from the penthouse were breathtaking. Service excellence, fine dining perfection, and pure luxury at every corner. Highly recommend!"</p>
+                    <p class="review-date">March 2025</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <h4>Isabella Romano</h4>
+                            <p>Italy</p>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                    <p class="review-text">"A luxury resort that doesn't compromise on comfort or elegance. The private villa experience was absolutely magical. Can't wait to return!"</p>
+                    <p class="review-date">February 2025</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <h4>James Thompson</h4>
+                            <p>Australia</p>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                    <p class="review-text">"Best vacation we've ever had. Everything was perfect from the moment we arrived. The team made us feel like royalty. Thank you for the memories!"</p>
+                    <p class="review-date">January 2025</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <p>Serenity Luxury Resort offers the finest in luxury hospitality with impeccable service and world-class amenities.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: info@serenityluxury.com</p>
+                    <p>Phone: +1-800-SERENITY</p>
+                    <p>Address: Paradise Island, Tropical Paradise</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <p>
+                        <a href="#">Facebook</a> | 
+                        <a href="#">Instagram</a> | 
+                        <a href="#">Twitter</a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Serenity Luxury Resort. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

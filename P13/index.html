@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudFlow - Intelligent Cloud Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">CloudFlow</div>
+                <ul class="nav-links">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+                <button class="btn-signup">Get Started</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Scale Your Business Without Limits</h1>
+                <p>CloudFlow provides enterprise-grade cloud solutions with flexible pricing that grows with you.</p>
+                <button class="btn-primary">Start Your Free Trial</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Powerful Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Lightning Fast</h3>
+                    <p>99.99% uptime guarantee with global CDN distribution</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Secure</h3>
+                    <p>Enterprise-grade encryption and compliance certifications</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Analytics</h3>
+                    <p>Real-time insights with advanced reporting tools</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Support</h3>
+                    <p>24/7 dedicated support from expert engineers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Calculator Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2>Flexible Pricing Calculator</h2>
+            <p class="pricing-subtitle">Customize your plan based on your needs</p>
+
+            <div class="pricing-calculator">
+                <div class="calculator-controls">
+                    <!-- Users Slider -->
+                    <div class="slider-group">
+                        <label for="users-slider">
+                            <span class="label-text">Active Users</span>
+                            <span class="label-value"><span id="users-value">100</span> users</span>
+                        </label>
+                        <input 
+                            type="range" 
+                            id="users-slider" 
+                            class="slider" 
+                            min="1" 
+                            max="10000" 
+                            value="100" 
+                            step="10"
+                        >
+                        <div class="slider-marks">
+                            <span>1</span>
+                            <span>5K</span>
+                            <span>10K</span>
+                        </div>
+                    </div>
+
+                    <!-- Storage Slider -->
+                    <div class="slider-group">
+                        <label for="storage-slider">
+                            <span class="label-text">Storage</span>
+                            <span class="label-value"><span id="storage-value">100</span> GB</span>
+                        </label>
+                        <input 
+                            type="range" 
+                            id="storage-slider" 
+                            class="slider" 
+                            min="10" 
+                            max="5000" 
+                            value="100" 
+                            step="10"
+                        >
+                        <div class="slider-marks">
+                            <span>10 GB</span>
+                            <span>2.5 TB</span>
+                            <span>5 TB</span>
+                        </div>
+                    </div>
+
+                    <!-- Features Slider -->
+                    <div class="slider-group">
+                        <label for="features-slider">
+                            <span class="label-text">Premium Features</span>
+                            <span class="label-value"><span id="features-value">0</span>% unlocked</span>
+                        </label>
+                        <input 
+                            type="range" 
+                            id="features-slider" 
+                            class="slider" 
+                            min="0" 
+                            max="100" 
+                            value="0" 
+                            step="10"
+                        >
+                        <div class="slider-marks">
+                            <span>Basic</span>
+                            <span>Standard</span>
+                            <span>Enterprise</span>
+                        </div>
+                    </div>
+
+                    <!-- Billing Period Toggle -->
+                    <div class="billing-toggle">
+                        <span class="toggle-label">Billing Period</span>
+                        <div class="toggle-switch">
+                            <input type="radio" id="monthly" name="billing" value="monthly" checked>
+                            <label for="monthly">Monthly</label>
+                            <input type="radio" id="annual" name="billing" value="annual">
+                            <label for="annual">Annual <span class="save-badge">Save 20%</span></label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pricing Card -->
+                <div class="pricing-card">
+                    <div class="price-display">
+                        <span class="currency">$</span>
+                        <span class="amount" id="price-amount">499</span>
+                        <span class="period" id="price-period">/month</span>
+                    </div>
+
+                    <div class="price-breakdown">
+                        <div class="breakdown-item">
+                            <span class="item-label">Users (<span id="breakdown-users">100</span>)</span>
+                            <span class="item-price" id="breakdown-users-price">$100</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span class="item-label">Storage (<span id="breakdown-storage">100</span>GB)</span>
+                            <span class="item-price" id="breakdown-storage-price">$299</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span class="item-label">Features (<span id="breakdown-features">0</span>%)</span>
+                            <span class="item-price" id="breakdown-features-price">$100</span>
+                        </div>
+                        <div class="breakdown-item discount" id="discount-item" style="display: none;">
+                            <span class="item-label">Annual Discount</span>
+                            <span class="item-price" id="breakdown-discount">-$1,196</span>
+                        </div>
+                    </div>
+
+                    <button class="btn-primary btn-large">Start Your Plan</button>
+                    <p class="price-note">30-day free trial. No credit card required.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>Can I upgrade or downgrade anytime?</h3>
+                    <p>Yes! You can adjust your plan at any time. Changes take effect on your next billing cycle.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What payment methods do you accept?</h3>
+                    <p>We accept all major credit cards, PayPal, and bank transfers for enterprise customers.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Is there a contract required?</h3>
+                    <p>No contracts! You can cancel anytime. We're confident you'll love our service.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you offer discounts for annual billing?</h3>
+                    <p>Yes, annual billing saves you 20% compared to monthly pricing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 CloudFlow. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

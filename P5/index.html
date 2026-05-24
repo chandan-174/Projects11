@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeMaster - Learn to Code Your Way</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">CodeMaster</div>
+                <ul class="nav-links">
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#instructors">Instructors</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Master Coding Skills<br><span class="highlight">Your Way</span></h1>
+                <p>Learn programming from industry experts. Start your journey to become a professional developer today.</p>
+                <button class="cta-button" onclick="scrollToSignup()">Start Learning Free</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Categories Section -->
+    <section id="courses" class="courses">
+        <div class="container">
+            <h2>Popular Course Categories</h2>
+            <p class="section-subtitle">Choose from our wide range of expertly-designed courses</p>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-icon">💻</div>
+                    <h3>Web Development</h3>
+                    <p>Master HTML, CSS, JavaScript, React, and more. Build modern responsive websites.</p>
+                    <a href="#">Explore Courses</a>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">🐍</div>
+                    <h3>Python Programming</h3>
+                    <p>Learn Python from basics to advanced. Perfect for data science and automation.</p>
+                    <a href="#">Explore Courses</a>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">📱</div>
+                    <h3>Mobile Development</h3>
+                    <p>Create iOS and Android apps with Swift, Kotlin, and React Native.</p>
+                    <a href="#">Explore Courses</a>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">🗄️</div>
+                    <h3>Database Design</h3>
+                    <p>Master SQL, MongoDB, and database architecture for scalable applications.</p>
+                    <a href="#">Explore Courses</a>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">☁️</div>
+                    <h3>Cloud Computing</h3>
+                    <p>AWS, Azure, and Google Cloud. Deploy and manage applications at scale.</p>
+                    <a href="#">Explore Courses</a>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">🤖</div>
+                    <h3>AI & Machine Learning</h3>
+                    <p>Dive into AI, neural networks, and machine learning with Python and TensorFlow.</p>
+                    <a href="#">Explore Courses</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructor Highlights Section -->
+    <section id="instructors" class="instructors">
+        <div class="container">
+            <h2>Learn from Expert Instructors</h2>
+            <p class="section-subtitle">Industry professionals with years of real-world experience</p>
+            <div class="instructors-grid">
+                <div class="instructor-card">
+                    <div class="instructor-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%)"></div>
+                    <h3>Sarah Chen</h3>
+                    <p class="specialty">Full Stack Web Developer</p>
+                    <p class="bio">15+ years building scalable web applications at tech startups and Fortune 500 companies.</p>
+                    <div class="instructor-stats">
+                        <div class="stat">
+                            <span class="number">50K+</span>
+                            <span class="label">Students</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">4.9★</span>
+                            <span class="label">Rating</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="instructor-card">
+                    <div class="instructor-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%)"></div>
+                    <h3>Michael Rodriguez</h3>
+                    <p class="specialty">Mobile Developer</p>
+                    <p class="bio">Created 30+ mobile apps. Expert in React Native and native iOS/Android development.</p>
+                    <div class="instructor-stats">
+                        <div class="stat">
+                            <span class="number">35K+</span>
+                            <span class="label">Students</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">4.8★</span>
+                            <span class="label">Rating</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="instructor-card">
+                    <div class="instructor-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)"></div>
+                    <h3>Emma Thompson</h3>
+                    <p class="specialty">Data Science & AI Expert</p>
+                    <p class="bio">PhD in Computer Science. Led AI initiatives at major tech companies. Published researcher.</p>
+                    <div class="instructor-stats">
+                        <div class="stat">
+                            <span class="number">42K+</span>
+                            <span class="label">Students</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">4.9★</span>
+                            <span class="label">Rating</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2>What Our Students Say</h2>
+            <p class="section-subtitle">Real feedback from learners who changed their careers</p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"CodeMaster helped me transition from marketing to web development. The courses are incredibly well-structured and the instructors actually care about student success!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background-color: #E8D4F8"></div>
+                        <div>
+                            <p class="author-name">Jessica Martinez</p>
+                            <p class="author-role">Junior Web Developer at TechCorp</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"The projects in the Python course are so practical. I landed a data analyst role within 3 months of completing the course. This platform is worth every penny!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background-color: #D4E8F8"></div>
+                        <div>
+                            <p class="author-name">Raj Patel</p>
+                            <p class="author-role">Data Analyst at Analytics Co</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"The instructors are super responsive and the community is amazing. I went from zero to building mobile apps in 4 months. Best investment I've made!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background-color: #F8E8D4"></div>
+                        <div>
+                            <p class="author-name">Alex Kim</p>
+                            <p class="author-role">iOS Developer at AppStudio</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Excellent teaching quality. The content is up-to-date with industry standards. I used CodeMaster to skill up and got a 30% salary increase!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background-color: #E8F8D4"></div>
+                        <div>
+                            <p class="author-name">Chris Lee</p>
+                            <p class="author-role">Senior Developer at CloudTech</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2>Simple, Transparent Pricing</h2>
+            <p class="section-subtitle">Choose the plan that fits your learning journey</p>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Starter</h3>
+                    <p class="price">Free</p>
+                    <p class="price-desc">Perfect for beginners</p>
+                    <ul class="features">
+                        <li>✓ Access to 10 beginner courses</li>
+                        <li>✓ Community forum access</li>
+                        <li>✓ Basic certificates</li>
+                        <li>✗ No instructor support</li>
+                        <li>✗ Limited projects</li>
+                    </ul>
+                    <button class="pricing-button pricing-button-outline">Get Started</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="badge">Most Popular</div>
+                    <h3>Professional</h3>
+                    <p class="price">$49<span class="period">/month</span></p>
+                    <p class="price-desc">For serious learners</p>
+                    <ul class="features">
+                        <li>✓ Unlimited courses</li>
+                        <li>✓ Priority instructor support</li>
+                        <li>✓ Verified certificates</li>
+                        <li>✓ Real-world projects</li>
+                        <li>✓ Career guidance</li>
+                    </ul>
+                    <button class="pricing-button" onclick="scrollToSignup()">Start Free Trial</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <p class="price">$199<span class="period">/month</span></p>
+                    <p class="price-desc">For teams & organizations</p>
+                    <ul class="features">
+                        <li>✓ Everything in Professional</li>
+                        <li>✓ Team management dashboard</li>
+                        <li>✓ Custom curriculum</li>
+                        <li>✓ Dedicated account manager</li>
+                        <li>✓ API access</li>
+                    </ul>
+                    <button class="pricing-button pricing-button-outline">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signup CTA Section -->
+    <section id="signup" class="signup-section">
+        <div class="container">
+            <div class="signup-content">
+                <h2>Ready to Start Your Coding Journey?</h2>
+                <p>Join 500K+ students learning on CodeMaster. Your first course is free!</p>
+                <form class="signup-form" onsubmit="handleSignup(event)">
+                    <div class="form-group">
+                        <input type="text" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="">Select Your Interest</option>
+                            <option value="web">Web Development</option>
+                            <option value="python">Python Programming</option>
+                            <option value="mobile">Mobile Development</option>
+                            <option value="data">Data Science</option>
+                            <option value="cloud">Cloud Computing</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="cta-button">Create My Account</button>
+                </form>
+                <p class="signup-note">✓ No credit card required • ✓ Instant access • ✓ Cancel anytime</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>CodeMaster</h4>
+                    <p>Empowering developers worldwide with quality education.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#courses">Courses</a></li>
+                        <li><a href="#instructors">Instructors</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <ul class="social-links">
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CodeMaster. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

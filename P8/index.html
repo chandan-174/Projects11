@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Life OS - Track, Achieve, Grow</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.js"></script>
+</head>
+<body>
+    <!-- Navigation Header -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="logo-icon">🎓</span>
+                <h1>Student Life OS</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#tracker">Tracker</a></li>
+                <li><a href="#insights">AI Insights</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+            </ul>
+            <div class="nav-auth">
+                <button class="btn-secondary" id="loginBtn">Login</button>
+                <button class="btn-primary" id="signupBtn">Sign Up</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Master Your Student Life</h2>
+                <p>Track goals, build lasting habits, and unlock your potential with AI-powered insights designed for students.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary btn-lg" id="cta-signup">Get Started Free</button>
+                    <button class="btn-outline btn-lg">Watch Demo</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-card">
+                    <div class="hero-card-header">📊 Your Progress</div>
+                    <div class="hero-mini-chart">
+                        <div class="mini-bar" style="height: 60%;"></div>
+                        <div class="mini-bar" style="height: 75%;"></div>
+                        <div class="mini-bar" style="height: 85%;"></div>
+                        <div class="mini-bar" style="height: 70%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2>Powerful Features Built for Students</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Smart Goal Tracking</h3>
+                    <p>Set and monitor academic, health, and personal goals with intelligent progress tracking.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Visual Analytics</h3>
+                    <p>Beautiful charts and graphs to visualize your progress across all areas of life.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI-Powered Insights</h3>
+                    <p>Get personalized recommendations to optimize your performance and productivity.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔥</div>
+                    <h3>Habit Building</h3>
+                    <p>Build positive habits with streak tracking and daily reminders.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Cross-Platform</h3>
+                    <p>Access your data anywhere - desktop, tablet, or mobile device.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3>Study Groups</h3>
+                    <p>Collaborate with peers, share goals, and motivate each other.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Tracker Preview Section -->
+    <section class="tracker-preview" id="tracker">
+        <div class="container">
+            <h2>Interactive Goal Tracker Preview</h2>
+            <div class="tracker-demo">
+                <div class="tracker-left">
+                    <div class="tracker-header">My Active Goals</div>
+                    <div class="goal-item active" data-goal="1">
+                        <div class="goal-checkbox">✓</div>
+                        <div class="goal-info">
+                            <div class="goal-title">Complete Machine Learning Course</div>
+                            <div class="goal-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 65%;"></div>
+                                </div>
+                                <span>65% - 13/20 modules</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="goal-item" data-goal="2">
+                        <div class="goal-checkbox"></div>
+                        <div class="goal-info">
+                            <div class="goal-title">Improve GPA to 3.8</div>
+                            <div class="goal-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 78%;"></div>
+                                </div>
+                                <span>78% - Current: 3.6</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="goal-item" data-goal="3">
+                        <div class="goal-checkbox"></div>
+                        <div class="goal-info">
+                            <div class="goal-title">Read 12 Books This Year</div>
+                            <div class="goal-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 42%;"></div>
+                                </div>
+                                <span>42% - 5/12 books</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="goal-item" data-goal="4">
+                        <div class="goal-checkbox"></div>
+                        <div class="goal-info">
+                            <div class="goal-title">Exercise 4x Per Week</div>
+                            <div class="goal-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 88%;"></div>
+                                </div>
+                                <span>88% - 30 day streak!</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tracker-right">
+                    <div class="tracker-header">Goal Details</div>
+                    <div class="goal-details" id="goalDetails">
+                        <div class="detail-section">
+                            <h4>Complete Machine Learning Course</h4>
+                            <div class="detail-meta">
+                                <span class="label">Category:</span>
+                                <span class="value">Education</span>
+                            </div>
+                            <div class="detail-meta">
+                                <span class="label">Deadline:</span>
+                                <span class="value">May 30, 2026</span>
+                            </div>
+                            <div class="detail-meta">
+                                <span class="label">Priority:</span>
+                                <span class="priority-high">High</span>
+                            </div>
+                            <div class="detail-description">
+                                <strong>Description:</strong>
+                                <p>Complete the comprehensive Machine Learning specialization from Coursera, covering supervised and unsupervised learning techniques.</p>
+                            </div>
+                            <div class="detail-milestones">
+                                <strong>Milestones:</strong>
+                                <ul>
+                                    <li><span class="check">✓</span> Foundation concepts (Completed)</li>
+                                    <li><span class="check">✓</span> Supervised learning (Completed)</li>
+                                    <li><span class="pending">◐</span> Unsupervised learning (In Progress)</li>
+                                    <li><span class="pending">○</span> Deep learning basics</li>
+                                    <li><span class="pending">○</span> Final project</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Progress Charts Section -->
+    <section class="charts-section">
+        <div class="container">
+            <h2>Your Progress at a Glance</h2>
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <h4>Goal Progress Overview</h4>
+                    <canvas id="progressChart"></canvas>
+                </div>
+                <div class="chart-card">
+                    <h4>Weekly Activity</h4>
+                    <canvas id="activityChart"></canvas>
+                </div>
+                <div class="chart-card">
+                    <h4>Goals by Category</h4>
+                    <canvas id="categoryChart"></canvas>
+                </div>
+                <div class="chart-card">
+                    <h4>Performance Trend</h4>
+                    <canvas id="trendChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Insights Section -->
+    <section class="insights-section" id="insights">
+        <div class="container">
+            <h2>AI-Powered Insights</h2>
+            <div class="insights-grid">
+                <div class="insight-card insight-recommendation">
+                    <div class="insight-icon">💡</div>
+                    <h3>Smart Recommendations</h3>
+                    <div class="insights-list">
+                        <div class="insight-item">
+                            <span class="insight-label">📚</span>
+                            <div class="insight-text">
+                                <strong>Boost GPA Performance:</strong>
+                                <p>Based on your study patterns, studying 30 minutes extra on Tuesday nights could improve your performance by 12%.</p>
+                            </div>
+                        </div>
+                        <div class="insight-item">
+                            <span class="insight-label">⏰</span>
+                            <div class="insight-text">
+                                <strong>Optimal Study Time:</strong>
+                                <p>Your peak productivity hours are 9-11 AM. Schedule challenging tasks during this window.</p>
+                            </div>
+                        </div>
+                        <div class="insight-item">
+                            <span class="insight-label">🎯</span>
+                            <div class="insight-text">
+                                <strong>Goal Alignment:</strong>
+                                <p>Your fitness streak is at risk! Maintain 4x weekly exercise to hit your annual health goal.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="insight-card insight-predictions">
+                    <div class="insight-icon">🔮</div>
+                    <h3>Predictive Analytics</h3>
+                    <div class="prediction-item">
+                        <span class="prediction-label">GPA Projection</span>
+                        <div class="prediction-content">
+                            <div class="current">Current: <strong>3.6</strong></div>
+                            <div class="projected">Projected: <strong>3.85</strong> ✓</div>
+                            <div class="prediction-bar">
+                                <div class="prediction-fill"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="prediction-item">
+                        <span class="prediction-label">Goal Completion Rate</span>
+                        <div class="prediction-content">
+                            <div class="current">Current: <strong>68%</strong></div>
+                            <div class="projected">Projected: <strong>92%</strong> ✓</div>
+                            <div class="prediction-bar">
+                                <div class="prediction-fill"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="prediction-item">
+                        <span class="prediction-label">Time to Goal Completion</span>
+                        <div class="prediction-content">
+                            <p><strong>All goals on track!</strong> Based on current pace, you'll complete 18/20 goals by year-end.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="insight-card insight-habits">
+                    <div class="insight-icon">🔥</div>
+                    <h3>Habit Insights</h3>
+                    <div class="habits-list">
+                        <div class="habit-item success">
+                            <div class="habit-streak">30</div>
+                            <div class="habit-info">
+                                <div class="habit-name">Exercise</div>
+                                <div class="habit-note">Day Streak 🔥</div>
+                            </div>
+                        </div>
+                        <div class="habit-item warning">
+                            <div class="habit-streak">8</div>
+                            <div class="habit-info">
+                                <div class="habit-name">Reading</div>
+                                <div class="habit-note">Day Streak ⚠️</div>
+                            </div>
+                        </div>
+                        <div class="habit-item success">
+                            <div class="habit-streak">45</div>
+                            <div class="habit-info">
+                                <div class="habit-name">Study</div>
+                                <div class="habit-note">Day Streak 🔥</div>
+                            </div>
+                        </div>
+                        <div class="habit-item">
+                            <div class="habit-streak">14</div>
+                            <div class="habit-info">
+                                <div class="habit-name">Sleep</div>
+                                <div class="habit-note">Day Streak ✓</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <h2>Simple, Transparent Pricing</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">Starter</div>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount">0</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Up to 3 goals</li>
+                        <li>✓ Basic progress tracking</li>
+                        <li>✓ Limited charts</li>
+                        <li>✗ AI Insights</li>
+                        <li>✗ Study groups</li>
+                    </ul>
+                    <button class="btn-outline">Get Started</button>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-header">Pro</div>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount">9.99</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Unlimited goals</li>
+                        <li>✓ Advanced tracking</li>
+                        <li>✓ All charts & analytics</li>
+                        <li>✓ AI Insights</li>
+                        <li>✓ Study groups</li>
+                    </ul>
+                    <button class="btn-primary">Start Free Trial</button>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">Premium</div>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount">19.99</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Everything in Pro</li>
+                        <li>✓ 1-on-1 coaching</li>
+                        <li>✓ Custom AI training</li>
+                        <li>✓ Priority support</li>
+                        <li>✓ Family sharing</li>
+                    </ul>
+                    <button class="btn-outline">Start Free Trial</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Transform Your Student Life?</h2>
+            <p>Join thousands of students already achieving their goals with Student Life OS</p>
+            <button class="btn-primary btn-lg" id="final-cta">Start Your Free Trial Today</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Student Life OS</h4>
+                    <p>Empowering students to achieve their goals.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Student Life OS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="auth-container">
+                <div class="auth-form">
+                    <h2>Welcome Back</h2>
+                    <p>Sign in to your Student Life OS account</p>
+                    <form id="loginForm">
+                        <div class="form-group">
+                            <label for="loginEmail">Email</label>
+                            <input type="email" id="loginEmail" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="loginPassword">Password</label>
+                            <input type="password" id="loginPassword" placeholder="••••••••" required>
+                        </div>
+                        <div class="form-remember">
+                            <input type="checkbox" id="rememberMe">
+                            <label for="rememberMe">Remember me</label>
+                        </div>
+                        <button type="submit" class="btn-primary btn-block">Sign In</button>
+                    </form>
+                    <div class="auth-divider">OR</div>
+                    <button class="btn-oauth">
+                        <span class="oauth-icon">🔷</span> Continue with Google
+                    </button>
+                    <button class="btn-oauth">
+                        <span class="oauth-icon">💻</span> Continue with GitHub
+                    </button>
+                    <p class="auth-footer">
+                        Don't have an account? <a href="#" id="switchToSignup">Sign up</a>
+                    </p>
+                </div>
+                <div class="auth-features">
+                    <h3>Why Sign In?</h3>
+                    <ul>
+                        <li>📊 Access all your goals and progress</li>
+                        <li>🤖 Get AI-powered insights</li>
+                        <li>👥 Connect with study groups</li>
+                        <li>📱 Sync across all devices</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="auth-container">
+                <div class="auth-form">
+                    <h2>Create Your Account</h2>
+                    <p>Join Student Life OS and start achieving your goals</p>
+                    <form id="signupForm">
+                        <div class="form-group">
+                            <label for="signupName">Full Name</label>
+                            <input type="text" id="signupName" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signupEmail">Email</label>
+                            <input type="email" id="signupEmail" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signupPassword">Password</label>
+                            <input type="password" id="signupPassword" placeholder="••••••••" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signupConfirm">Confirm Password</label>
+                            <input type="password" id="signupConfirm" placeholder="••••••••" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="studentStatus">I am a:</label>
+                            <select id="studentStatus" required>
+                                <option value="">Select your status</option>
+                                <option value="highschool">High School Student</option>
+                                <option value="undergraduate">Undergraduate</option>
+                                <option value="graduate">Graduate Student</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="agreeTerms" required>
+                            <label for="agreeTerms">I agree to the Terms of Service and Privacy Policy</label>
+                        </div>
+                        <button type="submit" class="btn-primary btn-block">Create Account</button>
+                    </form>
+                    <div class="auth-divider">OR</div>
+                    <button class="btn-oauth">
+                        <span class="oauth-icon">🔷</span> Sign up with Google
+                    </button>
+                    <button class="btn-oauth">
+                        <span class="oauth-icon">💻</span> Sign up with GitHub
+                    </button>
+                    <p class="auth-footer">
+                        Already have an account? <a href="#" id="switchToLogin">Sign in</a>
+                    </p>
+                </div>
+                <div class="auth-features">
+                    <h3>Get Started Today</h3>
+                    <ul>
+                        <li>🎓 Free 14-day Pro trial</li>
+                        <li>✨ No credit card required</li>
+                        <li>🚀 Set up in 2 minutes</li>
+                        <li>💪 Start tracking immediately</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

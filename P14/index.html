@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthVita - AI-Powered Health Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">♥️</span>
+                <h1>HealthVita</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#bmi">BMI Calculator</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#ai-recommendations">AI Recommendations</a></li>
+                <li><a href="#cta" class="btn-nav">Get Started</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Transform Your Health with AI-Powered Insights</h2>
+                <p>Get personalized health recommendations, track your vitals, and achieve your wellness goals</p>
+                <button class="btn-primary" onclick="document.getElementById('bmi').scrollIntoView({behavior: 'smooth'})">Start Health Assessment</button>
+            </div>
+            <div class="hero-visual">
+                <div class="health-icon">📊</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BMI Calculator Section -->
+    <section id="bmi" class="bmi-section">
+        <div class="container">
+            <h2>Quick BMI Calculator</h2>
+            <p class="section-subtitle">Calculate your Body Mass Index and get instant health insights</p>
+            
+            <div class="bmi-container">
+                <div class="bmi-input-form">
+                    <div class="input-group">
+                        <label for="height">Height (cm)</label>
+                        <input type="number" id="height" placeholder="Enter height" min="50" max="300" step="0.1">
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="weight">Weight (kg)</label>
+                        <input type="number" id="weight" placeholder="Enter weight" min="20" max="500" step="0.1">
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="age">Age (years)</label>
+                        <input type="number" id="age" placeholder="Enter age" min="1" max="120">
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="gender">Gender</label>
+                        <select id="gender">
+                            <option value="">Select Gender</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <button class="btn-primary" onclick="calculateBMI()">Calculate BMI</button>
+                </div>
+                
+                <div class="bmi-result">
+                    <div class="result-display" id="bmiResult" style="display: none;">
+                        <div class="bmi-value">
+                            <span class="value" id="bmiValue">--</span>
+                            <span class="label">BMI</span>
+                        </div>
+                        <div class="bmi-category" id="bmiCategory"></div>
+                        <div class="bmi-details">
+                            <p id="bmiMessage"></p>
+                        </div>
+                    </div>
+                    <div id="bmiPlaceholder" class="placeholder-text">
+                        <p>Enter your measurements to calculate BMI</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BMI Chart -->
+            <div class="chart-container">
+                <h3>BMI Categories Reference</h3>
+                <canvas id="bmiChart"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- Health Stats Dashboard Preview -->
+    <section id="dashboard" class="dashboard-section">
+        <div class="container">
+            <h2>Health Stats Dashboard Preview</h2>
+            <p class="section-subtitle">Monitor your vital signs and health metrics in real-time</p>
+            
+            <div class="dashboard-grid">
+                <!-- Vital Cards -->
+                <div class="vital-card">
+                    <div class="vital-header">
+                        <span class="vital-icon">❤️</span>
+                        <span class="vital-label">Heart Rate</span>
+                    </div>
+                    <div class="vital-value">72</div>
+                    <div class="vital-unit">bpm</div>
+                    <div class="vital-status normal">Normal</div>
+                </div>
+
+                <div class="vital-card">
+                    <div class="vital-header">
+                        <span class="vital-icon">💨</span>
+                        <span class="vital-label">Blood Pressure</span>
+                    </div>
+                    <div class="vital-value">120/80</div>
+                    <div class="vital-unit">mmHg</div>
+                    <div class="vital-status normal">Normal</div>
+                </div>
+
+                <div class="vital-card">
+                    <div class="vital-header">
+                        <span class="vital-icon">🌡️</span>
+                        <span class="vital-label">Temperature</span>
+                    </div>
+                    <div class="vital-value">37</div>
+                    <div class="vital-unit">°C</div>
+                    <div class="vital-status normal">Normal</div>
+                </div>
+
+                <div class="vital-card">
+                    <div class="vital-header">
+                        <span class="vital-icon">🫁</span>
+                        <span class="vital-label">Oxygen Level</span>
+                    </div>
+                    <div class="vital-value">98</div>
+                    <div class="vital-unit">%</div>
+                    <div class="vital-status normal">Excellent</div>
+                </div>
+            </div>
+
+            <!-- Charts Row -->
+            <div class="charts-row">
+                <div class="chart-card">
+                    <h3>Weekly Activity</h3>
+                    <canvas id="activityChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Health Metrics Distribution</h3>
+                    <canvas id="metricsChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Sleep Pattern (Past 7 Days)</h3>
+                    <canvas id="sleepChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Health Progress -->
+            <div class="progress-section">
+                <h3>Weekly Goals Progress</h3>
+                <div class="progress-items">
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span>Steps</span>
+                            <span class="percentage">75%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 75%;"></div>
+                        </div>
+                        <span class="progress-detail">7,500 / 10,000 steps</span>
+                    </div>
+
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span>Water Intake</span>
+                            <span class="percentage">60%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 60%;"></div>
+                        </div>
+                        <span class="progress-detail">1.5 / 2.5 liters</span>
+                    </div>
+
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span>Workout Time</span>
+                            <span class="percentage">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 85%;"></div>
+                        </div>
+                        <span class="progress-detail">42 / 50 minutes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Recommendations Section -->
+    <section id="ai-recommendations" class="ai-section">
+        <div class="container">
+            <h2>AI-Powered Personalized Recommendations</h2>
+            <p class="section-subtitle">Get smart health insights based on your profile and metrics</p>
+
+            <div class="recommendations-grid">
+                <!-- Nutrition Recommendation -->
+                <div class="recommendation-card">
+                    <div class="recommendation-header">
+                        <span class="rec-icon">🥗</span>
+                        <h3>Nutrition Plan</h3>
+                        <span class="ai-badge">AI Generated</span>
+                    </div>
+                    <div class="recommendation-content">
+                        <p class="ai-insight">Based on your BMI and activity level, you need approximately <strong>2,200 calories</strong> per day.</p>
+                        <div class="macro-breakdown">
+                            <div class="macro-item">
+                                <div class="macro-label">Protein</div>
+                                <div class="macro-value">165g (30%)</div>
+                            </div>
+                            <div class="macro-item">
+                                <div class="macro-label">Carbs</div>
+                                <div class="macro-value">275g (50%)</div>
+                            </div>
+                            <div class="macro-item">
+                                <div class="macro-label">Fats</div>
+                                <div class="macro-value">73g (20%)</div>
+                            </div>
+                        </div>
+                        <button class="btn-secondary">View Meal Plans</button>
+                    </div>
+                </div>
+
+                <!-- Fitness Recommendation -->
+                <div class="recommendation-card">
+                    <div class="recommendation-header">
+                        <span class="rec-icon">🏋️</span>
+                        <h3>Fitness Program</h3>
+                        <span class="ai-badge">AI Generated</span>
+                    </div>
+                    <div class="recommendation-content">
+                        <p class="ai-insight">Your fitness level suggests a <strong>moderate intensity workout</strong> routine.</p>
+                        <div class="exercise-plan">
+                            <div class="exercise-item">
+                                <span class="exercise-name">Cardio (3x/week)</span>
+                                <span class="exercise-time">30-45 min</span>
+                            </div>
+                            <div class="exercise-item">
+                                <span class="exercise-name">Strength Training (3x/week)</span>
+                                <span class="exercise-time">45-60 min</span>
+                            </div>
+                            <div class="exercise-item">
+                                <span class="exercise-name">Flexibility & Stretching (Daily)</span>
+                                <span class="exercise-time">10-15 min</span>
+                            </div>
+                        </div>
+                        <button class="btn-secondary">Start Workout</button>
+                    </div>
+                </div>
+
+                <!-- Lifestyle Recommendation -->
+                <div class="recommendation-card">
+                    <div class="recommendation-header">
+                        <span class="rec-icon">😴</span>
+                        <h3>Lifestyle Tips</h3>
+                        <span class="ai-badge">AI Generated</span>
+                    </div>
+                    <div class="recommendation-content">
+                        <p class="ai-insight">Optimize your health with these personalized lifestyle recommendations:</p>
+                        <div class="tips-list">
+                            <div class="tip-item">✓ Sleep 7-9 hours daily</div>
+                            <div class="tip-item">✓ Drink 2.5L water daily</div>
+                            <div class="tip-item">✓ Reduce screen time by 2 hours</div>
+                            <div class="tip-item">✓ Practice 10 min meditation daily</div>
+                        </div>
+                        <button class="btn-secondary">Learn More</button>
+                    </div>
+                </div>
+
+                <!-- Health Risk Assessment -->
+                <div class="recommendation-card">
+                    <div class="recommendation-header">
+                        <span class="rec-icon">⚠️</span>
+                        <h3>Health Risk Assessment</h3>
+                        <span class="ai-badge">AI Generated</span>
+                    </div>
+                    <div class="recommendation-content">
+                        <p class="ai-insight">Your current health profile shows <strong>low risk</strong> factors.</p>
+                        <div class="risk-items">
+                            <div class="risk-item">
+                                <span class="risk-level">✓ Cardiovascular Health</span>
+                                <span class="risk-score">Excellent</span>
+                            </div>
+                            <div class="risk-item">
+                                <span class="risk-level">⚠ Metabolic Health</span>
+                                <span class="risk-score">Good</span>
+                            </div>
+                            <div class="risk-item">
+                                <span class="risk-level">✓ Weight Management</span>
+                                <span class="risk-score">Excellent</span>
+                            </div>
+                        </div>
+                        <button class="btn-secondary">Get Full Report</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Confidence Score -->
+            <div class="confidence-section">
+                <h3>AI Recommendation Confidence</h3>
+                <div class="confidence-meter">
+                    <div class="meter-item">
+                        <div class="meter-label">Data Quality</div>
+                        <div class="meter-bar">
+                            <div class="meter-fill" style="width: 85%;"></div>
+                        </div>
+                        <span>85%</span>
+                    </div>
+                    <div class="meter-item">
+                        <div class="meter-label">Analysis Confidence</div>
+                        <div class="meter-bar">
+                            <div class="meter-fill" style="width: 92%;"></div>
+                        </div>
+                        <span>92%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <h2>Platform Features</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <span class="feature-icon">🔒</span>
+                    <h3>Secure & Private</h3>
+                    <p>Your health data is encrypted and protected</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">📱</span>
+                    <h3>Mobile Friendly</h3>
+                    <p>Access your health data on any device</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">🤖</span>
+                    <h3>AI Powered</h3>
+                    <p>Advanced algorithms for personalized insights</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">📊</span>
+                    <h3>Real-time Analytics</h3>
+                    <p>Track your health metrics in real-time</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="cta-section">
+        <div class="container">
+            <h2>Start Your Health Journey Today</h2>
+            <p>Join thousands of users improving their health with HealthVita</p>
+            <div class="cta-buttons">
+                <button class="btn-primary">Sign Up Free</button>
+                <button class="btn-outline">Learn More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 HealthVita. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

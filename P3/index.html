@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Data & Decision Intelligence System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">DecisionAI</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                <li><a href="#cta" class="nav-link">Get Started</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">AI Data & Decision Intelligence System</h1>
+            <p class="hero-tagline">Automate Data Analysis. Improve Decision Intelligence.</p>
+            <p class="hero-description">
+                Upload your data, let AI analyze it, and discover hidden patterns. 
+                Detect cognitive biases and make smarter decisions with confidence.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('cta')">Get Started</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('features')">Learn More</button>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="visual-placeholder">
+                <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Chart representation -->
+                    <circle cx="100" cy="100" r="80" fill="none" stroke="#3b82f6" stroke-width="2" opacity="0.2"/>
+                    <circle cx="100" cy="100" r="60" fill="none" stroke="#3b82f6" stroke-width="2" opacity="0.4"/>
+                    <circle cx="100" cy="100" r="40" fill="none" stroke="#3b82f6" stroke-width="2" opacity="0.6"/>
+                    <circle cx="100" cy="100" r="20" fill="#3b82f6" opacity="0.8"/>
+                    
+                    <!-- Data points -->
+                    <circle cx="170" cy="100" r="3" fill="#ef4444" opacity="0.7"/>
+                    <circle cx="100" cy="30" r="3" fill="#ef4444" opacity="0.7"/>
+                    <circle cx="65" cy="155" r="3" fill="#ef4444" opacity="0.7"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Powerful Features</h2>
+                <p class="section-subtitle">Everything you need to analyze data and improve your decisions</p>
+            </div>
+            
+            <div class="features-grid">
+                <!-- Feature Card 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 3v18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M7 14l3-3 2 2 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="15" cy="9" r="1" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Automated Data Analysis</h3>
+                    <p class="feature-description">
+                        Upload Excel or CSV files. Our AI instantly cleans, validates, 
+                        and processes your data with intelligent error detection.
+                    </p>
+                </div>
+
+                <!-- Feature Card 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">AI Decision Audit</h3>
+                    <p class="feature-description">
+                        Get a comprehensive audit of your decision-making process. 
+                        Understand the reasoning behind key choices and identify improvement areas.
+                    </p>
+                </div>
+
+                <!-- Feature Card 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Cognitive Bias Detection</h3>
+                    <p class="feature-description">
+                        Identifies common biases: confirmation bias, herd mentality, 
+                        anchoring, availability bias, and overconfidence. Stay objective.
+                    </p>
+                </div>
+
+                <!-- Feature Card 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M13 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V9z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M13 2v7h7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M9 15h6M9 19h6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Smart Recommendations</h3>
+                    <p class="feature-description">
+                        Receive personalized suggestions to enhance reasoning quality. 
+                        Get a decision quality score and actionable insights.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-subtitle">Three simple steps to better decisions</p>
+            </div>
+            
+            <div class="steps-container">
+                <!-- Step 1 -->
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <h3 class="step-title">Upload Your Data</h3>
+                    <p class="step-description">
+                        Drag and drop your Excel or CSV file. Our system automatically 
+                        detects the format and prepares it for analysis.
+                    </p>
+                </div>
+
+                <div class="step-divider"></div>
+
+                <!-- Step 2 -->
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <h3 class="step-title">Analyze Insights & Charts</h3>
+                    <p class="step-description">
+                        AI generates interactive charts, statistical summaries, and 
+                        uncovers patterns you might have missed.
+                    </p>
+                </div>
+
+                <div class="step-divider"></div>
+
+                <!-- Step 3 -->
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <h3 class="step-title">Evaluate Your Decision</h3>
+                    <p class="step-description">
+                        Receive a decision quality score, bias report, and recommendations 
+                        for improving your reasoning.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why This Project Section -->
+    <section class="why-project">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why This Project?</h2>
+                <p class="section-subtitle">Built for better thinking and decision-making</p>
+            </div>
+            
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <h4 class="benefit-title">Beginner-Friendly</h4>
+                    <p class="benefit-text">No technical skills required. If you can upload a file, you can use it.</p>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <h4 class="benefit-title">No Coding Required</h4>
+                    <p class="benefit-text">Intuitive interface designed for anyone to explore and analyze data.</p>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <h4 class="benefit-title">Improves Decision Quality</h4>
+                    <p class="benefit-text">Make smarter, more objective decisions backed by data and AI insights.</p>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <h4 class="benefit-title">Real-World Application</h4>
+                    <p class="benefit-text">Use it for business, research, personal planning, or academic projects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section id="cta" class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Start Analyzing Now</h2>
+                <p class="cta-description">
+                    Transform your data into insights. Improve your decision-making intelligence today.
+                </p>
+                <button class="btn btn-primary btn-lg">Get Started</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <h3 class="footer-brand">DecisionAI</h3>
+                    <p class="footer-subtitle">Built for Academic Use</p>
+                </div>
+                <div class="footer-text">
+                    <p>&copy; 2026 AI Data & Decision Intelligence System. All rights reserved.</p>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p>Designed to improve human thinking, not replace it.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

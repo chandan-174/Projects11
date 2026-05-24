@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Planner - Discover Your Next Adventure</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">✈️ TravelPlanner</div>
+            <h1>Plan Your Next Adventure</h1>
+            <p class="tagline">Discover amazing destinations and build your perfect itinerary</p>
+        </div>
+    </header>
+
+    <!-- Filters Section -->
+    <section class="filters-section">
+        <div class="container">
+            <h2>Filter Destinations</h2>
+            <div class="filters-grid">
+                <div class="filter-group">
+                    <label for="budget-range">Budget: <span id="budget-value">$5000</span></label>
+                    <input type="range" id="budget-range" min="500" max="10000" value="5000" step="100">
+                    <div class="range-labels">
+                        <span>$500</span>
+                        <span>$10,000</span>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <label for="duration-range">Duration: <span id="duration-value">7</span> days</label>
+                    <input type="range" id="duration-range" min="1" max="30" value="7" step="1">
+                    <div class="range-labels">
+                        <span>1 day</span>
+                        <span>30 days</span>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <label for="season">Season</label>
+                    <select id="season">
+                        <option value="all">All Seasons</option>
+                        <option value="spring">Spring</option>
+                        <option value="summer">Summer</option>
+                        <option value="fall">Fall</option>
+                        <option value="winter">Winter</option>
+                    </select>
+                </div>
+                <button id="reset-filters" class="reset-btn">Reset Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="container content-wrapper">
+            <!-- Destinations Section -->
+            <section class="destinations-section">
+                <h2>Explore Destinations</h2>
+                <div class="destinations-grid" id="destinations-grid">
+                    <!-- Destination cards will be generated here -->
+                </div>
+            </section>
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <!-- Map Section -->
+                <div class="map-section">
+                    <h3>Destination Map</h3>
+                    <div class="simulated-map" id="simulated-map">
+                        <svg width="100%" height="300" viewBox="0 0 400 300">
+                            <!-- Simple world map representation -->
+                            <rect width="400" height="300" fill="#e8f4f8"/>
+                            <!-- Continents (simplified) -->
+                            <path d="M 50 80 L 120 80 L 120 150 L 50 150 Z" fill="#90ee90" stroke="#333" stroke-width="1"/>
+                            <path d="M 150 50 L 250 50 L 250 180 L 150 180 Z" fill="#90ee90" stroke="#333" stroke-width="1"/>
+                            <path d="M 280 100 L 350 100 L 350 200 L 280 200 Z" fill="#90ee90" stroke="#333" stroke-width="1"/>
+                            <!-- Destination markers will be added here -->
+                            <g id="map-markers"></g>
+                        </svg>
+                    </div>
+                    <div class="map-legend">
+                        <div class="legend-item">
+                            <span class="marker available">●</span>
+                            <span>Available</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="marker selected">●</span>
+                            <span>Selected</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Itinerary Builder Section -->
+                <div class="itinerary-builder">
+                    <h3>Your Itinerary</h3>
+                    <div class="itinerary-info">
+                        <div class="info-item">
+                            <span>Destinations:</span>
+                            <strong id="selected-count">0</strong>
+                        </div>
+                        <div class="info-item">
+                            <span>Total Cost:</span>
+                            <strong id="total-cost">$0</strong>
+                        </div>
+                        <div class="info-item">
+                            <span>Duration:</span>
+                            <strong id="total-duration">0 days</strong>
+                        </div>
+                    </div>
+
+                    <div class="itinerary-list-container">
+                        <ul class="itinerary-list" id="itinerary-list">
+                            <!-- Itinerary items will be generated here -->
+                        </ul>
+                    </div>
+
+                    <button id="generate-itinerary" class="generate-btn">Generate Itinerary</button>
+                    <button id="download-itinerary" class="download-btn">Download Itinerary</button>
+                    <button id="clear-itinerary" class="clear-btn">Clear All</button>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Generated Itinerary Modal -->
+    <div id="itinerary-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Generated Itinerary</h2>
+            <div class="itinerary-details" id="itinerary-details">
+                <!-- Generated itinerary will appear here -->
+            </div>
+            <button id="save-itinerary-btn" class="save-btn">Save Itinerary</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

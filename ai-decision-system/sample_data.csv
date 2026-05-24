@@ -1,0 +1,51 @@
+Customer_ID,Customer_Name,Age,Gender,Product_Category,Purchase_Amount,Purchase_Date,Region,Satisfaction_Rating
+1001,John Smith,35,Male,Electronics,299.99,2023-01-15,North,4
+1002,Sarah Johnson,28,Female,Clothing,89.50,2023-01-16,South,5
+1003,Michael Brown,42,Male,Books,45.00,2023-01-17,East,3
+1004,Emily Davis,31,Female,Electronics,599.99,2023-01-18,West,5
+1005,David Wilson,39,Male,Home & Garden,156.75,2023-01-19,North,4
+1006,Jessica Garcia,26,Female,Sports,78.25,2023-01-20,South,4
+1007,Robert Martinez,45,Male,Electronics,349.99,2023-01-21,East,3
+1008,Amanda Anderson,33,Female,Books,67.50,2023-01-22,West,5
+1009,James Taylor,38,Male,Clothing,124.99,2023-01-23,North,4
+1010,Laura Thomas,29,Female,Home & Garden,89.99,2023-01-24,South,4
+1011,Christopher Jackson,41,Male,Sports,199.99,2023-01-25,East,5
+1012,Megan White,27,Female,Electronics,449.99,2023-01-26,West,4
+1013,Daniel Harris,36,Male,Books,34.50,2023-01-27,North,3
+1014,Samantha Martin,30,Female,Clothing,167.75,2023-01-28,South,5
+1015,Matthew Thompson,44,Male,Home & Garden,234.50,2023-01-29,East,4
+1016,Olivia Robinson,25,Female,Sports,145.99,2023-01-30,West,4
+1017,Joshua Clark,37,Male,Electronics,699.99,2023-01-31,North,5
+1018,Sophia Lewis,32,Female,Books,78.25,2023-02-01,South,4
+1019,Andrew Lee,40,Male,Clothing,98.50,2023-02-02,East,3
+1020,Isabella Walker,28,Female,Home & Garden,145.75,2023-02-03,West,5
+1021,William Hall,43,Male,Sports,289.99,2023-02-04,North,4
+1022,Mia Allen,26,Female,Electronics,379.99,2023-02-05,South,4
+1023,Alexander Young,39,Male,Books,56.75,2023-02-06,East,3
+1024,Charlotte King,31,Female,Clothing,134.50,2023-02-07,West,5
+1025,Benjamin Wright,35,Male,Home & Garden,198.25,2023-02-08,North,4
+1026,Abigail Lopez,29,Female,Sports,167.99,2023-02-09,South,4
+1027,Luke Hill,46,Male,Electronics,549.99,2023-02-10,East,5
+1028,Harper Green,27,Female,Books,89.50,2023-02-11,West,3
+1029,Henry Adams,38,Male,Clothing,145.75,2023-02-12,North,4
+1030,Evelyn Baker,33,Female,Home & Garden,234.99,2023-02-13,South,5
+1031,Jack Nelson,41,Male,Sports,324.50,2023-02-14,East,4
+1032,Elizabeth Carter,30,Female,Electronics,419.99,2023-02-15,West,4
+1033,Owen Mitchell,36,Male,Books,67.25,2023-02-16,North,3
+1034,Scarlett Perez,28,Female,Clothing,178.50,2023-02-17,South,5
+1035,Lucas Roberts,42,Male,Home & Garden,267.75,2023-02-18,East,4
+1036,Grace Turner,31,Female,Sports,198.99,2023-02-19,West,4
+1037,Mason Phillips,39,Male,Electronics,649.99,2023-02-20,North,5
+1038,Chloe Campbell,26,Female,Books,94.75,2023-02-21,South,3
+1039,Ethan Parker,37,Male,Clothing,156.25,2023-02-22,East,4
+1040,Victoria Evans,34,Female,Home & Garden,289.50,2023-02-23,West,5
+1041,Aiden Edwards,40,Male,Sports,345.99,2023-02-24,North,4
+1042,Lily Collins,29,Female,Electronics,489.99,2023-02-25,South,4
+1043,Noah Stewart,35,Male,Books,73.50,2023-02-26,East,3
+1044,Zoe Sanchez,32,Female,Clothing,189.75,2023-02-27,West,5
+1045,Liam Morris,43,Male,Home & Garden,312.25,2023-02-28,North,4
+1046,Nora Rogers,27,Female,Sports,223.99,2023-03-01,South,4
+1047,Caleb Reed,38,Male,Electronics,579.99,2023-03-02,East,5
+1048,Hannah Cook,30,Female,Books,85.25,2023-03-03,West,3
+1049,Ryan Morgan,41,Male,Clothing,167.50,2023-03-04,North,4
+1050,Lillian Bell,33,Female,Home & Garden,298.75,2023-03-05,South,5

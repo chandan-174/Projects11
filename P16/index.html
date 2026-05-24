@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameVerse - Gaming Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🎮 GameVerse</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#leaderboard">Leaderboard</a></li>
+                <li><a href="#games">Games</a></li>
+                <li><a href="#stats">My Stats</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to GameVerse</h1>
+            <p class="hero-subtitle">Compete, Play, Conquer</p>
+            <button class="cta-button">Start Playing Now</button>
+        </div>
+        <div class="hero-animation">
+            <div class="cube"></div>
+        </div>
+    </section>
+
+    <!-- Player Stats Section -->
+    <section class="stats-section" id="stats">
+        <div class="stats-container">
+            <h2 class="section-title">Your Gaming Stats</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">🎮</div>
+                    <div class="stat-label">Total Games</div>
+                    <div class="stat-value" data-target="2847">0</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🏆</div>
+                    <div class="stat-label">Total Wins</div>
+                    <div class="stat-value" data-target="1523">0</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⭐</div>
+                    <div class="stat-label">Achievements</div>
+                    <div class="stat-value" data-target="89">0</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🔥</div>
+                    <div class="stat-label">Current Streak</div>
+                    <div class="stat-value" data-target="47">0</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leaderboard Section -->
+    <section class="leaderboard-section" id="leaderboard">
+        <div class="leaderboard-container">
+            <h2 class="section-title">Global Leaderboard</h2>
+            <div class="leaderboard-controls">
+                <button class="filter-btn active" data-filter="overall">Overall</button>
+                <button class="filter-btn" data-filter="weekly">Weekly</button>
+                <button class="filter-btn" data-filter="monthly">Monthly</button>
+            </div>
+            <div class="leaderboard-table">
+                <div class="leaderboard-header">
+                    <div class="rank">Rank</div>
+                    <div class="player-name">Player</div>
+                    <div class="score">Score</div>
+                    <div class="level">Level</div>
+                </div>
+                <div class="leaderboard-body" id="leaderboardBody">
+                    <!-- Dynamically populated -->
+                </div>
+            </div>
+            <button class="refresh-btn" id="refreshBtn">🔄 Refresh Rankings</button>
+        </div>
+    </section>
+
+    <!-- Game Cards Section -->
+    <section class="games-section" id="games">
+        <div class="games-container">
+            <h2 class="section-title">Featured Games</h2>
+            <div class="games-grid">
+                <div class="game-card">
+                    <div class="game-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    <div class="game-info">
+                        <h3 class="game-title">Cosmic Quest</h3>
+                        <p class="game-description">Explore the vast universe and conquer alien worlds.</p>
+                        <div class="game-stats">
+                            <span class="players">👥 12.4K Players</span>
+                            <span class="rating">⭐ 4.8/5</span>
+                        </div>
+                        <button class="play-btn">Play Now</button>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <div class="game-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    <div class="game-info">
+                        <h3 class="game-title">Neon Rush</h3>
+                        <p class="game-description">Experience fast-paced action in a cyberpunk world.</p>
+                        <div class="game-stats">
+                            <span class="players">👥 18.7K Players</span>
+                            <span class="rating">⭐ 4.9/5</span>
+                        </div>
+                        <button class="play-btn">Play Now</button>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <div class="game-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                    <div class="game-info">
+                        <h3 class="game-title">Ocean Mystery</h3>
+                        <p class="game-description">Uncover secrets hidden in the deepest oceans.</p>
+                        <div class="game-stats">
+                            <span class="players">👥 8.9K Players</span>
+                            <span class="rating">⭐ 4.7/5</span>
+                        </div>
+                        <button class="play-btn">Play Now</button>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <div class="game-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                    <div class="game-info">
+                        <h3 class="game-title">Dragon's Realm</h3>
+                        <p class="game-description">Battle epic dragons and master ancient magic.</p>
+                        <div class="game-stats">
+                            <span class="players">👥 15.2K Players</span>
+                            <span class="rating">⭐ 4.8/5</span>
+                        </div>
+                        <button class="play-btn">Play Now</button>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <div class="game-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+                    <div class="game-info">
+                        <h3 class="game-title">Pixel Paradise</h3>
+                        <p class="game-description">Retro-style adventure in a colorful pixel world.</p>
+                        <div class="game-stats">
+                            <span class="players">👥 22.1K Players</span>
+                            <span class="rating">⭐ 4.6/5</span>
+                        </div>
+                        <button class="play-btn">Play Now</button>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <div class="game-image" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);"></div>
+                    <div class="game-info">
+                        <h3 class="game-title">Thunder Strike</h3>
+                        <p class="game-description">Use lightning powers to defeat your enemies.</p>
+                        <div class="game-stats">
+                            <span class="players">👥 19.3K Players</span>
+                            <span class="rating">⭐ 4.7/5</span>
+                        </div>
+                        <button class="play-btn">Play Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Score Simulation Section -->
+    <section class="simulation-section">
+        <div class="simulation-container">
+            <h2 class="section-title">Score Simulator</h2>
+            <div class="simulator-content">
+                <div class="simulator-panel">
+                    <h3>Simulate Your Performance</h3>
+                    <div class="input-group">
+                        <label for="gameSelect">Select Game:</label>
+                        <select id="gameSelect">
+                            <option value="cosmic">Cosmic Quest</option>
+                            <option value="neon">Neon Rush</option>
+                            <option value="ocean">Ocean Mystery</option>
+                            <option value="dragon">Dragon's Realm</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="difficultySelect">Difficulty:</label>
+                        <select id="difficultySelect">
+                            <option value="easy">Easy</option>
+                            <option value="medium" selected>Medium</option>
+                            <option value="hard">Hard</option>
+                            <option value="insane">Insane</option>
+                        </select>
+                    </div>
+                    <button class="simulate-btn" id="simulateBtn">Simulate Game</button>
+                </div>
+                <div class="simulator-result" id="simulatorResult" style="display: none;">
+                    <div class="result-content">
+                        <div class="result-score">Score: <span id="resultScore">0</span></div>
+                        <div class="result-status" id="resultStatus"></div>
+                        <div class="result-multiplier">Multiplier: <span id="resultMultiplier">1x</span></div>
+                        <button class="close-result-btn" onclick="closeResult()">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 GameVerse. All rights reserved. 🎮</p>
+            <div class="social-links">
+                <a href="#" class="social-link">Twitter</a>
+                <a href="#" class="social-link">Discord</a>
+                <a href="#" class="social-link">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

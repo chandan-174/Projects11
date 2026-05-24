@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="AuraWeave is a premium fashion e-commerce platform for kids, women, and girls. Handcrafted pieces, luxury fabrics, effortless comfort." />
+    <title>AuraWeave — Premium Fashion for Women, Girls & Kids</title>
+
+    <!-- Fonts (optional CDN) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+    <!-- Icons (optional CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- =========================
+      Sticky glass navbar
+    ========================== -->
+    <header class="nav-shell" id="top">
+        <nav class="nav" aria-label="Primary navigation">
+            <div class="container nav__inner">
+                <a class="brand" href="#top" aria-label="AuraWeave home">
+                    <span class="brand__mark" aria-hidden="true">
+                        <span class="brand__ring"></span>
+                        <span class="brand__thread"></span>
+                    </span>
+                    <span class="brand__text">AuraWeave</span>
+                </a>
+
+                <button class="nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+                    <span class="nav__toggleLines" aria-hidden="true"></span>
+                </button>
+
+                <div class="nav__menu" id="navMenu">
+                    <a class="nav__link" href="#categories">Categories</a>
+                    <a class="nav__link" href="#featured">Featured</a>
+                    <a class="nav__link" href="#arrivals">New Arrivals</a>
+                    <a class="nav__link" href="#about">About</a>
+                    <a class="nav__link" href="#testimonials">Reviews</a>
+                    <a class="nav__link" href="#newsletter">Offers</a>
+
+                    <button class="nav__cart" type="button" id="cartBtn" aria-label="Open cart">
+                        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                        <span class="nav__cartText">Cart</span>
+                        <span class="nav__cartCount" id="cartCount" aria-label="Cart items">0</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <!-- =========================
+          Hero
+        ========================== -->
+        <section class="hero" aria-label="AuraWeave hero">
+            <div class="hero__bg" aria-hidden="true"></div>
+
+            <div class="container hero__inner">
+                <div class="hero__copy" data-reveal>
+                    <p class="eyebrow">Premium handcrafted fashion</p>
+                    <h1 class="hero__title">Where Style Meets Comfort</h1>
+                    <p class="hero__subtitle">
+                        Elegant, breathable fabrics. Boutique-level finish. Designed for women, girls, and kids — made to move beautifully.
+                    </p>
+
+                    <div class="hero__cta">
+                        <a class="btn btn--primary" href="#featured" data-cta="women">Shop Women</a>
+                        <a class="btn btn--ghost" href="#featured" data-cta="kids">Shop Kids</a>
+                    </div>
+
+                    <div class="hero__badges" aria-label="Brand highlights">
+                        <div class="chip" data-reveal>
+                            <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+                            <span>Hand-finished details</span>
+                        </div>
+                        <div class="chip" data-reveal>
+                            <i class="fa-solid fa-leaf" aria-hidden="true"></i>
+                            <span>Skin-friendly fabrics</span>
+                        </div>
+                        <div class="chip" data-reveal>
+                            <i class="fa-solid fa-truck-fast" aria-hidden="true"></i>
+                            <span>Fast delivery</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero images (external, lazy-loaded) -->
+                <div class="hero__visual" aria-hidden="true">
+                    <div class="heroCard heroCard--a" data-reveal>
+                        <img
+                            src="https://images.unsplash.com/photo-1520975958223-5ae98c1829c5?auto=format&fit=crop&w=900&q=80"
+                            alt="AuraWeave women fashion look"
+                            loading="lazy"
+                            decoding="async"
+                        />
+                        <div class="heroCard__shine"></div>
+                    </div>
+                    <div class="heroCard heroCard--b" data-reveal>
+                        <img
+                            src="https://images.unsplash.com/photo-1520975958233-9b1a6e2e9fe4?auto=format&fit=crop&w=900&q=80"
+                            alt="AuraWeave girls fashion look"
+                            loading="lazy"
+                            decoding="async"
+                        />
+                        <div class="heroCard__shine"></div>
+                    </div>
+                    <div class="heroCard heroCard--c" data-reveal>
+                        <img
+                            src="https://images.unsplash.com/photo-1520975869011-3e7c1a3e6f4a?auto=format&fit=crop&w=900&q=80"
+                            alt="AuraWeave kids fashion look"
+                            loading="lazy"
+                            decoding="async"
+                        />
+                        <div class="heroCard__shine"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+          Categories
+        ========================== -->
+        <section class="section" id="categories" aria-label="Shop categories">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="h2" data-reveal>Shop by Category</h2>
+                    <p class="muted" data-reveal>Curated drops designed for every moment — from playdays to soirées.</p>
+                </div>
+
+                <div class="categoryGrid">
+                    <button class="categoryCard" type="button" data-category="Women" data-reveal>
+                        <div class="categoryCard__img">
+                            <img
+                                src="https://images.unsplash.com/photo-1520975682038-49f3f1b1d5b0?auto=format&fit=crop&w=1100&q=80"
+                                alt="Women category"
+                                loading="lazy"
+                                decoding="async"
+                            />
+                        </div>
+                        <div class="categoryCard__meta">
+                            <h3>Women</h3>
+                            <p>Luxury essentials, elevated.</p>
+                        </div>
+                        <span class="categoryCard__cta">Explore</span>
+                    </button>
+
+                    <button class="categoryCard" type="button" data-category="Girls" data-reveal>
+                        <div class="categoryCard__img">
+                            <img
+                                src="https://images.unsplash.com/photo-1520975868595-351c1a93c9ef?auto=format&fit=crop&w=1100&q=80"
+                                alt="Girls category"
+                                loading="lazy"
+                                decoding="async"
+                            />
+                        </div>
+                        <div class="categoryCard__meta">
+                            <h3>Girls</h3>
+                            <p>Playful silhouettes, premium feel.</p>
+                        </div>
+                        <span class="categoryCard__cta">Explore</span>
+                    </button>
+
+                    <button class="categoryCard" type="button" data-category="Kids" data-reveal>
+                        <div class="categoryCard__img">
+                            <img
+                                src="https://images.unsplash.com/photo-1520975958367-1b4d6452e287?auto=format&fit=crop&w=1100&q=80"
+                                alt="Kids category"
+                                loading="lazy"
+                                decoding="async"
+                            />
+                        </div>
+                        <div class="categoryCard__meta">
+                            <h3>Kids</h3>
+                            <p>Soft, safe, made to last.</p>
+                        </div>
+                        <span class="categoryCard__cta">Explore</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+          Featured products
+        ========================== -->
+        <section class="section section--alt" id="featured" aria-label="Featured products">
+            <div class="container">
+                <div class="section__head">
+                    <div>
+                        <h2 class="h2" data-reveal>Featured Picks</h2>
+                        <p class="muted" data-reveal>Investor-grade polish: clean fit, refined palette, premium details.</p>
+                    </div>
+                    <div class="filters" data-reveal aria-label="Product filters">
+                        <button class="pill is-active" type="button" data-filter="All">All</button>
+                        <button class="pill" type="button" data-filter="Women">Women</button>
+                        <button class="pill" type="button" data-filter="Girls">Girls</button>
+                        <button class="pill" type="button" data-filter="Kids">Kids</button>
+                    </div>
+                </div>
+
+                <div class="productGrid" id="productsGrid" aria-live="polite">
+                    <!-- JS renders product cards -->
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+          Trending / New arrivals carousel
+        ========================== -->
+        <section class="section" id="arrivals" aria-label="New arrivals">
+            <div class="container">
+                <div class="section__head">
+                    <div>
+                        <h2 class="h2" data-reveal>Trending & New Arrivals</h2>
+                        <p class="muted" data-reveal>Swipe-worthy looks — minimal, luxe, and ready to wear.</p>
+                    </div>
+                    <div class="carouselBtns" data-reveal>
+                        <button class="iconBtn" type="button" id="arrivalsPrev" aria-label="Previous">
+                            <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                        </button>
+                        <button class="iconBtn" type="button" id="arrivalsNext" aria-label="Next">
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="carousel" id="arrivalsCarousel" tabindex="0" aria-label="New arrivals carousel">
+                    <!-- JS renders arrival cards -->
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+          About brand
+        ========================== -->
+        <section class="section section--alt" id="about" aria-label="About AuraWeave">
+            <div class="container about">
+                <div class="about__media" data-reveal>
+                    <img
+                        src="https://images.unsplash.com/photo-1520975695005-0c3fdf3a0c7b?auto=format&fit=crop&w=1200&q=80"
+                        alt="Handcrafted fabric texture"
+                        loading="lazy"
+                        decoding="async"
+                    />
+                    <div class="about__badge">
+                        <span class="about__badgeTop">Handcrafted</span>
+                        <span class="about__badgeBottom">since 2019</span>
+                    </div>
+                </div>
+                <div class="about__copy">
+                    <h2 class="h2" data-reveal>Designed with care. Woven with purpose.</h2>
+                    <p class="muted" data-reveal>
+                        AuraWeave blends boutique craftsmanship with modern silhouettes. Every stitch is considered — from breathable
+                        cotton blends to soft inner linings that feel gentle against skin.
+                    </p>
+                    <div class="about__list" data-reveal>
+                        <div class="aboutItem">
+                            <i class="fa-solid fa-crown" aria-hidden="true"></i>
+                            <div>
+                                <h3>Luxury finishing</h3>
+                                <p>Clean seams, elevated trims, and premium textures.</p>
+                            </div>
+                        </div>
+                        <div class="aboutItem">
+                            <i class="fa-solid fa-scissors" aria-hidden="true"></i>
+                            <div>
+                                <h3>Tailor-inspired fits</h3>
+                                <p>Refined proportions that flatter and move comfortably.</p>
+                            </div>
+                        </div>
+                        <div class="aboutItem">
+                            <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                            <div>
+                                <h3>Everyday softness</h3>
+                                <p>Skin-friendly materials for kids and adults alike.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+          Testimonials
+        ========================== -->
+        <section class="section" id="testimonials" aria-label="Customer testimonials">
+            <div class="container">
+                <div class="section__head">
+                    <div>
+                        <h2 class="h2" data-reveal>Loved by Customers</h2>
+                        <p class="muted" data-reveal>Premium feel, real comfort — and compliments every time.</p>
+                    </div>
+                    <div class="dots" id="testimonialDots" aria-label="Testimonials pagination"></div>
+                </div>
+
+                <div class="testimonialRow" id="testimonialRow" tabindex="0" aria-label="Testimonials slider">
+                    <!-- JS renders testimonial cards -->
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+          Newsletter / offer
+        ========================== -->
+        <section class="section section--alt" id="newsletter" aria-label="Newsletter offer">
+            <div class="container">
+                <div class="newsletter" data-reveal>
+                    <div class="newsletter__copy">
+                        <p class="eyebrow">First order offer</p>
+                        <h2 class="h2">Get 20% off on first order</h2>
+                        <p class="muted">Join the AuraWeave list for drops, limited editions, and private offers.</p>
+                    </div>
+                    <form class="newsletter__form" id="newsletterForm">
+                        <label class="srOnly" for="emailInput">Email address</label>
+                        <input id="emailInput" type="email" inputmode="email" autocomplete="email" placeholder="Enter your email" required />
+                        <button class="btn btn--primary" type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================
+      Footer
+    ========================== -->
+    <footer class="footer" aria-label="Footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <div class="brand brand--footer">
+                    <span class="brand__mark" aria-hidden="true">
+                        <span class="brand__ring"></span>
+                        <span class="brand__thread"></span>
+                    </span>
+                    <span class="brand__text">AuraWeave</span>
+                </div>
+                <p class="muted">Luxury fashion essentials for women, girls, and kids — designed to feel as good as they look.</p>
+            </div>
+
+            <div class="footer__cols">
+                <div class="footerCol">
+                    <h3>Shop</h3>
+                    <a href="#featured">Featured</a>
+                    <a href="#categories">Categories</a>
+                    <a href="#arrivals">New Arrivals</a>
+                </div>
+                <div class="footerCol">
+                    <h3>About</h3>
+                    <a href="#about">Brand Story</a>
+                    <a href="#testimonials">Reviews</a>
+                    <a href="#newsletter">Offers</a>
+                </div>
+                <div class="footerCol">
+                    <h3>Contact</h3>
+                    <a href="#" data-action="contact">Support</a>
+                    <a href="#" data-action="shipping">Shipping</a>
+                    <a href="#" data-action="returns">Returns</a>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <div class="social" aria-label="Social links">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+                </div>
+                <p class="muted">&copy; <span id="year"></span> AuraWeave. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =========================
+      Quick view modal
+    ========================== -->
+    <div class="modal" id="quickViewModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Product preview">
+        <div class="modal__overlay" data-modal-close></div>
+        <div class="modal__panel" role="document">
+            <button class="modal__close" type="button" aria-label="Close" data-modal-close>
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <div class="modal__content" id="quickViewContent">
+                <!-- JS injects product preview -->
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================
+      Cart drawer
+    ========================== -->
+    <div class="drawer" id="cartDrawer" aria-hidden="true" aria-label="Cart drawer">
+        <div class="drawer__overlay" data-drawer-close></div>
+        <aside class="drawer__panel" role="dialog" aria-modal="true" aria-label="Your cart">
+            <div class="drawer__head">
+                <h3>Your Cart</h3>
+                <button class="iconBtn" type="button" aria-label="Close cart" data-drawer-close>
+                    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="drawer__body" id="cartItems" aria-live="polite">
+                <!-- JS injects cart items -->
+            </div>
+            <div class="drawer__foot">
+                <div class="drawer__total">
+                    <span>Total</span>
+                    <strong id="cartTotal">$0</strong>
+                </div>
+                <button class="btn btn--primary btn--full" type="button" id="checkoutBtn">Checkout</button>
+                <p class="drawer__note">Frontend demo only. Checkout is simulated.</p>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Toast notifications -->
+    <div class="toastHost" id="toastHost" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

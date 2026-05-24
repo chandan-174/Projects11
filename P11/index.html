@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamFlix - Netflix Style Landing Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">StreamFlix</div>
+            <div class="nav-menu">
+                <button class="nav-item active" data-category="all">All</button>
+                <button class="nav-item" data-category="action">Action</button>
+                <button class="nav-item" data-category="drama">Drama</button>
+                <button class="nav-item" data-category="comedy">Comedy</button>
+                <button class="nav-item" data-category="sci-fi">Sci-Fi</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <video class="hero-video" autoplay muted loop>
+            <source src="https://videos.pexels.com/video-files/3583654/3583654-sd_640_360_30fps.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to StreamFlix</h1>
+            <p class="hero-subtitle">Discover thousands of movies and series</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">Play Now</button>
+                <button class="btn btn-secondary">More Info</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Trending Now Section -->
+        <section class="movie-section">
+            <h2 class="section-title">Trending Now</h2>
+            <div class="carousel-container">
+                <button class="carousel-btn prev" data-carousel="trending-carousel">❮</button>
+                <div class="carousel" id="trending-carousel">
+                    <!-- Movie cards will be inserted here by JavaScript -->
+                </div>
+                <button class="carousel-btn next" data-carousel="trending-carousel">❯</button>
+            </div>
+        </section>
+
+        <!-- Popular Section -->
+        <section class="movie-section">
+            <h2 class="section-title">Popular on StreamFlix</h2>
+            <div class="carousel-container">
+                <button class="carousel-btn prev" data-carousel="popular-carousel">❮</button>
+                <div class="carousel" id="popular-carousel">
+                    <!-- Movie cards will be inserted here by JavaScript -->
+                </div>
+                <button class="carousel-btn next" data-carousel="popular-carousel">❯</button>
+            </div>
+        </section>
+
+        <!-- Top Rated Section -->
+        <section class="movie-section">
+            <h2 class="section-title">Top Rated</h2>
+            <div class="carousel-container">
+                <button class="carousel-btn prev" data-carousel="toprated-carousel">❮</button>
+                <div class="carousel" id="toprated-carousel">
+                    <!-- Movie cards will be inserted here by JavaScript -->
+                </div>
+                <button class="carousel-btn next" data-carousel="toprated-carousel">❯</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Movie Details Modal -->
+    <div class="modal" id="movieModal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <img id="modalImage" class="modal-image" src="" alt="Movie">
+            </div>
+            <div class="modal-body">
+                <h2 id="modalTitle"></h2>
+                <div class="modal-meta">
+                    <span id="modalYear" class="meta-item"></span>
+                    <span class="meta-separator">•</span>
+                    <span id="modalRating" class="meta-item">⭐ <span id="modalRatingValue"></span></span>
+                    <span class="meta-separator">•</span>
+                    <span id="modalCategory" class="meta-item"></span>
+                </div>
+                <p id="modalDescription" class="modal-description"></p>
+                <div class="modal-actions">
+                    <button class="btn btn-primary">Play</button>
+                    <button class="btn btn-secondary">Add to List</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hover Preview Card (appears on mouse enter) -->
+    <div class="preview-card" id="previewCard">
+        <img id="previewImage" class="preview-image" src="" alt="Preview">
+        <div class="preview-info">
+            <h3 id="previewTitle"></h3>
+            <p id="previewCategory" class="preview-category"></p>
+            <p id="previewRating" class="preview-rating"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

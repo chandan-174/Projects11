@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevFlow - Developer Productivity Tool</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">DevFlow</div>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#demo">Demo</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="typing-wrapper">
+                    <span class="typing-text" id="typingText"></span>
+                    <span class="cursor"></span>
+                </span>
+            </h1>
+            <p class="hero-subtitle">Boost your development workflow with intelligent code management and real-time collaboration</p>
+            <button class="cta-button">Get Started Free</button>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-box">✨</div>
+            <div class="floating-box delay-1">💻</div>
+            <div class="floating-box delay-2">⚡</div>
+        </div>
+    </section>
+
+    <!-- Code Editor Preview -->
+    <section id="demo" class="demo-section">
+        <h2>Interactive Code Editor Preview</h2>
+        <div class="editor-container">
+            <div class="editor-header">
+                <div class="editor-tabs">
+                    <button class="tab active" data-file="app">app.js</button>
+                    <button class="tab" data-file="config">config.json</button>
+                    <button class="tab" data-file="styles">styles.css</button>
+                </div>
+                <button class="copy-btn" id="copyBtn">📋 Copy</button>
+            </div>
+            <div class="editor-content">
+                <div class="line-numbers">
+                    <div>1</div>
+                    <div>2</div>
+                    <div>3</div>
+                    <div>4</div>
+                    <div>5</div>
+                    <div>6</div>
+                </div>
+                <pre><code id="codeContent" class="language-javascript">function createApp() {
+  const app = new DevFlow();
+  
+  app.initialize({
+    theme: 'dark',
+    features: ['collab', 'ai-assist']
+  });
+}</code></pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Walkthrough -->
+    <section id="features" class="features-section">
+        <h2>Feature Walkthrough</h2>
+        <div class="features-container">
+            <!-- Feature 1 -->
+            <div class="feature-card">
+                <div class="feature-number">01</div>
+                <div class="feature-content">
+                    <h3>Intelligent Code Analysis</h3>
+                    <p>Real-time code analysis with AI-powered suggestions to improve code quality and catch errors before they happen.</p>
+                    <div class="feature-animation">
+                        <div class="code-analysis-demo">
+                            <span class="analysis-item highlight">✓ Performance</span>
+                            <span class="analysis-item">Security</span>
+                            <span class="analysis-item">Best Practices</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="feature-card">
+                <div class="feature-number">02</div>
+                <div class="feature-content">
+                    <h3>Real-time Collaboration</h3>
+                    <p>Work together seamlessly with instant synchronization, live cursors, and integrated team chat.</p>
+                    <div class="feature-animation">
+                        <div class="collab-demo">
+                            <div class="user-cursor user-1">👤 Alice</div>
+                            <div class="user-cursor user-2">👥 Bob</div>
+                            <div class="user-cursor user-3">👨‍💼 Charlie</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="feature-card">
+                <div class="feature-number">03</div>
+                <div class="feature-content">
+                    <h3>Smart Snippets & Shortcuts</h3>
+                    <p>Access thousands of code snippets, create custom shortcuts, and boost productivity with smart autocomplete.</p>
+                    <div class="feature-animation">
+                        <div class="snippets-demo">
+                            <div class="snippet-item">→ func</div>
+                            <div class="snippet-item">→ async</div>
+                            <div class="snippet-item">→ react</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="feature-card">
+                <div class="feature-number">04</div>
+                <div class="feature-content">
+                    <h3>Version Control Integration</h3>
+                    <p>Seamless Git integration with visual diff viewer, branch management, and commit history visualization.</p>
+                    <div class="feature-animation">
+                        <div class="git-demo">
+                            <div class="git-branch main">main</div>
+                            <div class="git-branch feature">feature</div>
+                            <div class="git-badge">↓ Pull Request</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 5 -->
+            <div class="feature-card">
+                <div class="feature-number">05</div>
+                <div class="feature-content">
+                    <h3>Performance Monitoring</h3>
+                    <p>Built-in performance profiler to identify bottlenecks and optimize your code in real-time.</p>
+                    <div class="feature-animation">
+                        <div class="perf-demo">
+                            <div class="perf-bar">
+                                <div class="perf-fill good"></div>
+                            </div>
+                            <span class="perf-text">89% optimized</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 6 -->
+            <div class="feature-card">
+                <div class="feature-number">06</div>
+                <div class="feature-content">
+                    <h3>Dark & Light Themes</h3>
+                    <p>Eye-friendly themes designed by developers for developers. Switch seamlessly based on your preference.</p>
+                    <div class="feature-animation">
+                        <div class="theme-demo">
+                            <div class="theme-sample dark">Dark</div>
+                            <div class="theme-sample light">Light</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Stats Section -->
+    <section class="stats-section">
+        <h2>Trusted by Developers Worldwide</h2>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number" data-target="10000">0</div>
+                <div class="stat-label">Active Users</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="50000">0</div>
+                <div class="stat-label">Code Lines Saved</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="99">0</div>
+                <div class="stat-label">Uptime %</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="24">0</div>
+                <div class="stat-label">Support Hours</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <h2>Ready to Transform Your Development Workflow?</h2>
+        <p>Join thousands of developers already using DevFlow</p>
+        <button class="cta-button primary">Start Free Trial</button>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 DevFlow. All rights reserved. | Built with ❤️ for developers</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
